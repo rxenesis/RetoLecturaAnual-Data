@@ -1,0 +1,42 @@
+{
+  "version_esquema": 1,
+  "version_datos": "1.0.0",
+  "archivos": [
+    {
+      "nombre": "estructura_biblica_rvr1960.json",
+      "ruta": "data/estructura_biblica_rvr1960.json",
+      "bytes": 13429,
+      "sha256": "15ccfff824a2688c621e4af676890100b7a51c85bb6e334ac94a605851ebf78b"
+    },
+    {
+      "nombre": "plan_cronologico_bisiesto.json",
+      "ruta": "data/plan_cronologico_bisiesto.json",
+      "bytes": 14452,
+      "sha256": "1cf9a97148b67d20b7198ed5f85819f40c2657bfc831a7770b44a268e00322fe"
+    },
+    {
+      "nombre": "plan_seis_meses_bisiesto.json",
+      "ruta": "data/plan_seis_meses_bisiesto.json",
+      "bytes": 7290,
+      "sha256": "5b60acd31b52aee4bd7fd0c1fd22ddf380c0459e7bd96e1fb19b8f01ce021250"
+    },
+    {
+      "nombre": "plan_tematico_bisiesto.json",
+      "ruta": "data/plan_tematico_bisiesto.json",
+      "bytes": 18064,
+      "sha256": "5282938968be9ac876844c32f734122ecf49abd638309a8e8b0c04e3d97db19d"
+    },
+    {
+      "nombre": "plan_tradicional_2_anios_bisiesto.json",
+      "ruta": "data/plan_tradicional_2_anios_bisiesto.json",
+      "bytes": 46752,
+      "sha256": "a68ba0ab903f7caab6bece5eb48375c952217e109759d8a63c6ae36d283170d9"
+    },
+    {
+      "nombre": "plan_tradicional_bisiesto.json",
+      "ruta": "data/plan_tradicional_bisiesto.json",
+      "bytes": 13218,
+      "sha256": "8a936497c0552a06d7650cfb40cdf3b9c528ec88259f7e0e8ce12e8e37aca17a"
+    }
+  ]
+}
