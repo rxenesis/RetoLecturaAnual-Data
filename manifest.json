@@ -1,6 +1,6 @@
 {
   "version_esquema": 1,
-  "version_datos": "1.1.1",
+  "version_datos": "1.1.2",
   "archivos": [
     {
       "nombre": "estructura_biblica_rvr1960.json",
@@ -24,7 +24,7 @@
       "nombre": "plan_tematico_bisiesto.json",
       "ruta": "data/plan_tematico_bisiesto.json",
       "bytes": 18064,
-      "sha256": "522315a4effc5028b6be4125173846a412f7a176f3f576f414e37745399dd5c0"
+      "sha256": "5282938968be9ac876844c32f734122ecf49abd638309a8e8b0c04e3d97db19d"
     },
     {
       "nombre": "plan_tradicional_2_anios_bisiesto.json",
